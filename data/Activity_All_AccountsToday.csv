@@ -1,21 +1,17 @@
-﻿Activity ,,,,,,,,,,,
-All Accounts ,,,,,,,,,,,
-"as of 12/06/2026 at 03:27:09 PM""",,,,,,,,,,,
-,,,,,,,,,,,
+﻿"Activity 
+All Accounts 
+as of 12/08/2026 at 09:37:26 AM"
+
 Date,Activity Description,Quantity,Symbol,Price,Amount,Cash Balance,Description,Commission,Fees,Account,Type
-Dec-4-2026,YOU BOUGHT OPENING TRANSACTION,2,SPX271015C8225,178.35,"-35,672.01","21,489.19",CALL (SPX) NEW S & P 500 INDEX OCT 15 27 $8225 (100 SHS),1.98,0.03,Limited Liability Company *9613,Margin
-Dec-4-2026,YOU SOLD CLOSING TRANSACTION,-2,SPX270716C8500,42.04,"8,405.99","57,161.20",CALL (SPX) NEW S & P 500 INDEX JUL 16 27 $8500 (100 SHS),1.98,0.03,Limited Liability Company *9613,Margin
-Dec-4-2026,YOU SOLD OPENING TRANSACTION,-3,SPX270319C8075,25.71,"7,710.00","48,755.21",CALL (SPX) NEW S & P 500 INDEX MAR 19 27 $8075 (100 SHS),2.96,0.04,Limited Liability Company *9613,Margin
-Dec-4-2026,YOU BOUGHT CLOSING TRANSACTION,3,SPX261218C8350,0.17,-51.04,"41,045.21",CALL (SPX) NEW S & P 500 INDEX DEC 18 26 $8350 (100 SHS),--,0.04,Limited Liability Company *9613,Margin
-,Totals,,,,"-148,110.17",,,"4,585.36",80.46,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-Disclosure,,,,,,,,,,,
-The data and information in this spreadsheet is provided to you solely for your use and is not for distribution. ,,,,,,,,,,,
-The spreadsheet is provided for informational purposes only, and is not intended to provide advice, nor should it be construed as an offer to sell, a solicitation of an offer to buy or a recommendation for any security ,,,,,,,,
-or digital asset by Fidelity or any third party. Data and information shown is based on information known to Fidelity as of the date it was exported and is subject to change. ,,,,,,,,,,,
-It should not be used in place of your account statements or trade confirmations and is not intended for tax reporting purposes. ,,,,,,,,,,,
-For more information on the data included in this spreadsheet, including any limitations thereof, go to Fidelity.com.,,,,,,,,,
- ,,,,,,,,,,,
-Brokerage services are provided by Fidelity Brokerage Services LLC (FBS), 900 Salem Street, Smithfield, RI 02917. Custody and other services provided by National Financial Services LLC (NFS). ,,,,,,,,
-Both are Fidelity Investment companies and members SIPC," NYSE. Neither FBS nor NFS offer crypto as a direct investment nor provide trading or custody services for such assets.""",,,,,,,,,,
+,Totals,,,,,,,,,,
+
+
+Disclosure
+"The data and information in this spreadsheet is provided to you solely for your use and is not for distribution. 
+The spreadsheet is provided for informational purposes only, and is not intended to provide advice, nor should it be construed as an offer to sell, a solicitation of an offer to buy or a recommendation for any security 
+or digital asset by Fidelity or any third party. Data and information shown is based on information known to Fidelity as of the date it was exported and is subject to change. 
+It should not be used in place of your account statements or trade confirmations and is not intended for tax reporting purposes. 
+For more information on the data included in this spreadsheet, including any limitations thereof, go to Fidelity.com.
+ 
+Brokerage services are provided by Fidelity Brokerage Services LLC (FBS), 900 Salem Street, Smithfield, RI 02917. Custody and other services provided by National Financial Services LLC (NFS). 
+Both are Fidelity Investment companies and members SIPC, NYSE. Neither FBS nor NFS offer crypto as a direct investment nor provide trading or custody services for such assets."
