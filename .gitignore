@@ -1,0 +1,5 @@
+# Full price workbook stays local; build_web_data.py writes the slim copy to data/web/
+data/prices_dividends_adjusted.xlsx
+*.xlsx
+__pycache__/
+*conflicted copy*

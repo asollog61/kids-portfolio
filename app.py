@@ -258,14 +258,19 @@ def load_activity() -> pd.DataFrame:
 
 @st.cache_data(show_spinner=False, ttl=300)
 def load_price_book():
+    # Slim Parquet copies built by build_web_data.py (what's committed to GitHub);
+    # fall back to the full workbook when running locally without them.
+    web_dir = DATA_DIR / "web"
     excel_path = DATA_DIR / "prices_dividends_adjusted.xlsx"
-    if not excel_path.exists():
+    if (web_dir / "adjclose.parquet").exists():
+        adj = pd.read_parquet(web_dir / "adjclose.parquet")
+        meta = pd.read_parquet(web_dir / "metadata.parquet")
+        meta = meta.astype(object).where(meta.notna(), np.nan)
+    elif excel_path.exists():
+        adj = pd.read_excel(excel_path, sheet_name="AdjClose")
+        meta = pd.read_excel(excel_path, sheet_name="Metadata")
+    else:
         return None
-
-    adj = pd.read_excel(excel_path, sheet_name="AdjClose")
-    draw = pd.read_excel(excel_path, sheet_name="Drawdown")
-    vol = pd.read_excel(excel_path, sheet_name="Volatility")
-    meta = pd.read_excel(excel_path, sheet_name="Metadata")
 
     def _prep(df):
         df = _fix_price_columns(df)
@@ -275,9 +280,11 @@ def load_price_book():
             df = df.set_index("Date")
         return df
 
-    adj = _prep(adj)
-    draw = _prep(draw)
-    vol = _prep(vol)
+    adj = _prep(adj).apply(pd.to_numeric, errors="coerce")
+    # Same formulas as the workbook's Drawdown / Volatility sheets:
+    # drawdown from running peak, and 63-trading-day annualized volatility.
+    draw = adj / adj.cummax() - 1
+    vol = adj.apply(lambda s: s.dropna().pct_change().rolling(63).std() * np.sqrt(252))
 
     meta = meta.rename(
         columns={
